@@ -1,4 +1,4 @@
-# 🏃 Endless Runner Game (Python – Console Based)
+# 🏃 Endless Runner Game
 
 This is a **simple text-based Endless Runner game** developed using **pure Python**.  
 The game runs in the terminal and demonstrates basic game logic using loops, conditionals, and timing.
